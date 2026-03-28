@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蔚蓝档案 - 学生礼物偏好查询</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'PingFang SC', Roboto, 'Helvetica Neue', sans-serif;
+            background: linear-gradient(135deg, #345087 0%, #4385bf 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .search-box {
+            background: white;
+            border-radius: 50px;
+            padding: 5px 20px;
+            display: flex;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            margin-bottom: 30px;
+        }
+
+        .search-box input {
+            flex: 1;
+            border: none;
+            padding: 15px 10px;
+            font-size: 1.1rem;
+            outline: none;
+            border-radius: 50px;
+            background: transparent;
+        }
+
+        .search-box button {
+            background: linear-gradient(135deg, #667eea 0%, #284075 100%);
+            border: none;
+            color: white;
+            padding: 0 30px;
+            border-radius: 50px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .search-box button:hover {
+            transform: scale(1.02);
+        }
+
+        .stats {
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 15px 20px;
+            color: white;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .students-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 20px;
+        }
+
+        .student-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+
+        .student-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+
+        .card-header {
+            background: linear-gradient(135deg, #66d2ea 0%, #027ac9 100%);
+            padding: 15px 20px;
+            color: white;
+        }
+
+        .card-header h3 {
+            font-size: 1.3rem;
+            margin-bottom: 5px;
+        }
+
+        .card-header .name-en {
+            font-size: 0.85rem;
+            opacity: 0.8;
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        .gift-list {
+            list-style: none;
+        }
+
+        .gift-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .gift-item:last-child {
+            border-bottom: none;
+        }
+
+        .gift-name {
+            font-weight: 500;
+            color: #333;
+        }
+
+        .gift-affection {
+            background: #ffd966;
+            color: #8b6b1a;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        .empty-gifts {
+            color: #999;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .no-result {
+            text-align: center;
+            color: white;
+            padding: 60px;
+            font-size: 1.2rem;
+        }
+
+        .loading {
+            text-align: center;
+            color: white;
+            padding: 60px;
+            font-size: 1.2rem;
+        }
+
+        footer {
+            text-align: center;
+            color: rgba(255,255,255,0.7);
+            margin-top: 40px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎮 蔚蓝档案 · 礼物偏好查询</h1>
+            <p>输入学生名字，快速查看 TA 喜欢什么礼物</p>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="输入学生名字，例如：Shiroko、Hoshino、Yuuka..." autocomplete="off">
+            <button onclick="searchStudent()">🔍 搜索</button>
+        </div>
+
+        <div class="stats" id="stats">
+            <span>📊 正在加载数据...</span>
+        </div>
+
+        <div id="studentsContainer" class="students-grid">
+            <div class="loading">⏳ 正在加载学生数据...</div>
+        </div>
+
+        <footer>
+            💡 数据来自 Schale DB | 点击卡片可清空搜索
+        </footer>
+    </div>
+
+    <script>
+        let studentsData = [];
+
+        async function loadData() {
+            try {
+                const response = await fetch('ba_gifts.json');
+                const data = await response.json();
+                
+                if (data.students) {
+                    studentsData = data.students;
+                } else if (Array.isArray(data)) {
+                    studentsData = data;
+                } else {
+                    studentsData = [];
+                }
+                
+                updateStats();
+                renderStudents(studentsData);
+            } catch (error) {
+                console.error('加载数据失败:', error);
+                document.getElementById('studentsContainer').innerHTML = 
+                    '<div class="no-result">❌ 数据加载失败，请确保 ba_gifts.json 文件存在</div>';
+                document.getElementById('stats').innerHTML = '<span>⚠️ 数据加载失败</span>';
+            }
+        }
+
+        function updateStats() {
+            const total = studentsData.length;
+            const withGifts = studentsData.filter(s => s.gifts && s.gifts.length > 0 && s.gifts[0].name !== "暂无礼物数据").length;
+            document.getElementById('stats').innerHTML = `
+                <span>🎓 学生总数: ${total}</span>
+                <span>🎁 有礼物数据: ${withGifts}</span>
+                <span>💝 点击卡片可清空搜索</span>
+            `;
+        }
+
+        function searchStudent() {
+            const keyword = document.getElementById('searchInput').value.trim().toLowerCase();
+            
+            if (keyword === '') {
+                renderStudents(studentsData);
+                updateStats();
+                return;
+            }
+            
+            const filtered = studentsData.filter(student => {
+                const name = (student.name || '').toLowerCase();
+                const nameCn = (student.name_cn || '').toLowerCase();
+                return name.includes(keyword) || nameCn.includes(keyword);
+            });
+            
+            renderStudents(filtered);
+            document.getElementById('stats').innerHTML = `
+                <span>🔍 找到 ${filtered.length} 名学生</span>
+                <span>📝 关键词: "${keyword}"</span>
+                <span>💡 点击卡片或清空输入框显示全部</span>
+            `;
+        }
+
+        function clearSearch() {
+            document.getElementById('searchInput').value = '';
+            renderStudents(studentsData);
+            updateStats();
+        }
+
+        function renderStudents(students) {
+            const container = document.getElementById('studentsContainer');
+            
+            if (students.length === 0) {
+                container.innerHTML = '<div class="no-result">😢 没有找到匹配的学生，试试其他名字吧~</div>';
+                return;
+            }
+            
+            container.innerHTML = students.map(student => `
+                <div class="student-card" onclick="clearSearch()">
+                    <div class="card-header">
+                        <h3>${escapeHtml(student.name_cn || student.name || '未知')}</h3>
+                        <div class="name-en">${escapeHtml(student.name || '')}</div>
+                    </div>
+                    <div class="card-body">
+                        ${renderGifts(student.gifts)}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderGifts(gifts) {
+            if (!gifts || gifts.length === 0) {
+                return '<div class="empty-gifts">🎁 暂无礼物数据</div>';
+            }
+            
+            return `
+                <ul class="gift-list">
+                    ${gifts.map(gift => `
+                        <li class="gift-item">
+                            <span class="gift-name">${escapeHtml(gift.name || '未知礼物')}</span>
+                            <span class="gift-affection">+${gift.affection || 0}</span>
+                        </li>
+                    `).join('')}
+                </ul>
+            `;
+        }
+
+        function escapeHtml(str) {
+            if (!str) return '';
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        document.getElementById('searchInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                searchStudent();
+            }
+        });
+
+        loadData();
+    </script>
+</body>
+</html>

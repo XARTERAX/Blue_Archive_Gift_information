@@ -1,0 +1,2844 @@
+{
+  "students": [
+    {
+      "name": "Aru",
+      "name_cn": "Aru",
+      "icon_url": "https://schaledb.com/images/students/icon/10000.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Eimi",
+      "name_cn": "Eimi",
+      "icon_url": "https://schaledb.com/images/students/icon/10001.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Haruna",
+      "name_cn": "Haruna",
+      "icon_url": "https://schaledb.com/images/students/icon/10002.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hifumi",
+      "name_cn": "Hifumi",
+      "icon_url": "https://schaledb.com/images/students/icon/10003.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hina",
+      "name_cn": "Hina",
+      "icon_url": "https://schaledb.com/images/students/icon/10004.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hoshino",
+      "name_cn": "Hoshino",
+      "icon_url": "https://schaledb.com/images/students/icon/10005.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Iori",
+      "name_cn": "Iori",
+      "icon_url": "https://schaledb.com/images/students/icon/10006.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Maki",
+      "name_cn": "Maki",
+      "icon_url": "https://schaledb.com/images/students/icon/10007.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Neru",
+      "name_cn": "Neru",
+      "icon_url": "https://schaledb.com/images/students/icon/10008.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Izumi",
+      "name_cn": "Izumi",
+      "icon_url": "https://schaledb.com/images/students/icon/10009.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Shiroko",
+      "name_cn": "Shiroko",
+      "icon_url": "https://schaledb.com/images/students/icon/10010.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Shun",
+      "name_cn": "Shun",
+      "icon_url": "https://schaledb.com/images/students/icon/10011.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Sumire",
+      "name_cn": "Sumire",
+      "icon_url": "https://schaledb.com/images/students/icon/10012.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Tsurugi",
+      "name_cn": "Tsurugi",
+      "icon_url": "https://schaledb.com/images/students/icon/10013.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Akane",
+      "name_cn": "Akane",
+      "icon_url": "https://schaledb.com/images/students/icon/13000.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Chise",
+      "name_cn": "Chise",
+      "icon_url": "https://schaledb.com/images/students/icon/13001.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Akari",
+      "name_cn": "Akari",
+      "icon_url": "https://schaledb.com/images/students/icon/13002.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hasumi",
+      "name_cn": "Hasumi",
+      "icon_url": "https://schaledb.com/images/students/icon/13003.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Nonomi",
+      "name_cn": "Nonomi",
+      "icon_url": "https://schaledb.com/images/students/icon/13004.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kayoko",
+      "name_cn": "Kayoko",
+      "icon_url": "https://schaledb.com/images/students/icon/13005.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Mutsuki",
+      "name_cn": "Mutsuki",
+      "icon_url": "https://schaledb.com/images/students/icon/13006.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Junko",
+      "name_cn": "Junko",
+      "icon_url": "https://schaledb.com/images/students/icon/13007.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Serika",
+      "name_cn": "Serika",
+      "icon_url": "https://schaledb.com/images/students/icon/13008.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Tsubaki",
+      "name_cn": "Tsubaki",
+      "icon_url": "https://schaledb.com/images/students/icon/13009.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Yuuka",
+      "name_cn": "Yuuka",
+      "icon_url": "https://schaledb.com/images/students/icon/13010.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Haruka",
+      "name_cn": "Haruka",
+      "icon_url": "https://schaledb.com/images/students/icon/16000.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Asuna",
+      "name_cn": "Asuna",
+      "icon_url": "https://schaledb.com/images/students/icon/16001.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kotori",
+      "name_cn": "Kotori",
+      "icon_url": "https://schaledb.com/images/students/icon/16002.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Suzumi",
+      "name_cn": "Suzumi",
+      "icon_url": "https://schaledb.com/images/students/icon/16003.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Pina",
+      "name_cn": "Pina",
+      "icon_url": "https://schaledb.com/images/students/icon/16004.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hibiki",
+      "name_cn": "Hibiki",
+      "icon_url": "https://schaledb.com/images/students/icon/20000.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Karin",
+      "name_cn": "Karin",
+      "icon_url": "https://schaledb.com/images/students/icon/20001.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Saya",
+      "name_cn": "Saya",
+      "icon_url": "https://schaledb.com/images/students/icon/20002.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Airi",
+      "name_cn": "Airi",
+      "icon_url": "https://schaledb.com/images/students/icon/23000.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Fuuka",
+      "name_cn": "Fuuka",
+      "icon_url": "https://schaledb.com/images/students/icon/23001.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hanae",
+      "name_cn": "Hanae",
+      "icon_url": "https://schaledb.com/images/students/icon/23002.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hare",
+      "name_cn": "Hare",
+      "icon_url": "https://schaledb.com/images/students/icon/23003.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Utaha",
+      "name_cn": "Utaha",
+      "icon_url": "https://schaledb.com/images/students/icon/23004.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Ayane",
+      "name_cn": "Ayane",
+      "icon_url": "https://schaledb.com/images/students/icon/23005.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Chinatsu",
+      "name_cn": "Chinatsu",
+      "icon_url": "https://schaledb.com/images/students/icon/26000.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kotama",
+      "name_cn": "Kotama",
+      "icon_url": "https://schaledb.com/images/students/icon/26001.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Juri",
+      "name_cn": "Juri",
+      "icon_url": "https://schaledb.com/images/students/icon/26002.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Serina",
+      "name_cn": "Serina",
+      "icon_url": "https://schaledb.com/images/students/icon/26003.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Shimiko",
+      "name_cn": "Shimiko",
+      "icon_url": "https://schaledb.com/images/students/icon/26004.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Yoshimi",
+      "name_cn": "Yoshimi",
+      "icon_url": "https://schaledb.com/images/students/icon/26005.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Mashiro",
+      "name_cn": "Mashiro",
+      "icon_url": "https://schaledb.com/images/students/icon/20003.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Izuna",
+      "name_cn": "Izuna",
+      "icon_url": "https://schaledb.com/images/students/icon/10014.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Shizuko",
+      "name_cn": "Shizuko",
+      "icon_url": "https://schaledb.com/images/students/icon/23006.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Aris",
+      "name_cn": "Aris",
+      "icon_url": "https://schaledb.com/images/students/icon/10015.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Midori",
+      "name_cn": "Midori",
+      "icon_url": "https://schaledb.com/images/students/icon/10016.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Momoi",
+      "name_cn": "Momoi",
+      "icon_url": "https://schaledb.com/images/students/icon/13011.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Cherino",
+      "name_cn": "Cherino",
+      "icon_url": "https://schaledb.com/images/students/icon/10017.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Nodoka",
+      "name_cn": "Nodoka",
+      "icon_url": "https://schaledb.com/images/students/icon/26006.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Yuzu",
+      "name_cn": "Yuzu",
+      "icon_url": "https://schaledb.com/images/students/icon/10018.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Azusa",
+      "name_cn": "Azusa",
+      "icon_url": "https://schaledb.com/images/students/icon/10019.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hanako",
+      "name_cn": "Hanako",
+      "icon_url": "https://schaledb.com/images/students/icon/23007.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Koharu",
+      "name_cn": "Koharu",
+      "icon_url": "https://schaledb.com/images/students/icon/10020.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Azusa (Swimsuit)",
+      "name_cn": "Azusa (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10021.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Mashiro (Swimsuit)",
+      "name_cn": "Mashiro (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/20004.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Tsurugi (Swimsuit)",
+      "name_cn": "Tsurugi (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/16005.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hifumi (Swimsuit)",
+      "name_cn": "Hifumi (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/20005.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hina (Swimsuit)",
+      "name_cn": "Hina (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10022.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Iori (Swimsuit)",
+      "name_cn": "Iori (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10023.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Izumi (Swimsuit)",
+      "name_cn": "Izumi (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/16006.png",
+      "gifts": [
+        {
+          "name": "法式正统派巴菲",
+          "affection": 180
+        },
+        {
+          "name": "抹茶滚珠饮料",
+          "affection": 60
+        },
+        {
+          "name": "游泳圈",
+          "affection": 60
+        },
+        {
+          "name":"豪华饼干盒",
+          "affection": 40
+        },
+        {
+          "name":"应急口粮",
+          "affection": 40
+        }
+      ]
+    },
+    {
+      "name": "Shiroko (Cycling)",
+      "name_cn": "Shiroko (Cycling)",
+      "icon_url": "https://schaledb.com/images/students/icon/10024.png",
+      "gifts": [
+        {
+          "name": "藏宝图",
+          "affection": 60
+        },
+        {
+          "name": "佩洛洛腹肌滚轮",
+          "affection": 40
+        },
+        {
+          "name": "健身环",
+          "affection": 40
+        }
+      ]
+    },
+    {
+      "name": "Shun (Small)",
+      "name_cn": "Shun (Small)",
+      "icon_url": "https://schaledb.com/images/students/icon/10025.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kirino",
+      "name_cn": "Kirino",
+      "icon_url": "https://schaledb.com/images/students/icon/13012.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Saya (Casual)",
+      "name_cn": "Saya (Casual)",
+      "icon_url": "https://schaledb.com/images/students/icon/20006.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Neru (Bunny)",
+      "name_cn": "Neru (Bunny)",
+      "icon_url": "https://schaledb.com/images/students/icon/10026.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Karin (Bunny)",
+      "name_cn": "Karin (Bunny)",
+      "icon_url": "https://schaledb.com/images/students/icon/10027.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Asuna (Bunny)",
+      "name_cn": "Asuna (Bunny)",
+      "icon_url": "https://schaledb.com/images/students/icon/10028.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Natsu",
+      "name_cn": "Natsu",
+      "icon_url": "https://schaledb.com/images/students/icon/10029.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Mari",
+      "name_cn": "Mari",
+      "icon_url": "https://schaledb.com/images/students/icon/23008.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hatsune Miku",
+      "name_cn": "Hatsune Miku",
+      "icon_url": "https://schaledb.com/images/students/icon/20007.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Ako",
+      "name_cn": "Ako",
+      "icon_url": "https://schaledb.com/images/students/icon/20008.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Cherino (Hot Spring)",
+      "name_cn": "Cherino (Hot Spring)",
+      "icon_url": "https://schaledb.com/images/students/icon/20009.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Chinatsu (Hot Spring)",
+      "name_cn": "Chinatsu (Hot Spring)",
+      "icon_url": "https://schaledb.com/images/students/icon/10030.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Tomoe",
+      "name_cn": "Tomoe",
+      "icon_url": "https://schaledb.com/images/students/icon/16007.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Nodoka (Hot Spring)",
+      "name_cn": "Nodoka (Hot Spring)",
+      "icon_url": "https://schaledb.com/images/students/icon/20010.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Aru (New Year)",
+      "name_cn": "Aru (New Year)",
+      "icon_url": "https://schaledb.com/images/students/icon/10031.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Mutsuki (New Year)",
+      "name_cn": "Mutsuki (New Year)",
+      "icon_url": "https://schaledb.com/images/students/icon/10032.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Serika (New Year)",
+      "name_cn": "Serika (New Year)",
+      "icon_url": "https://schaledb.com/images/students/icon/20011.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Wakamo",
+      "name_cn": "Wakamo",
+      "icon_url": "https://schaledb.com/images/students/icon/10033.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Fubuki",
+      "name_cn": "Fubuki",
+      "icon_url": "https://schaledb.com/images/students/icon/16008.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Sena",
+      "name_cn": "Sena",
+      "icon_url": "https://schaledb.com/images/students/icon/20012.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Chihiro",
+      "name_cn": "Chihiro",
+      "icon_url": "https://schaledb.com/images/students/icon/20013.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Mimori",
+      "name_cn": "Mimori",
+      "icon_url": "https://schaledb.com/images/students/icon/10034.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Ui",
+      "name_cn": "Ui",
+      "icon_url": "https://schaledb.com/images/students/icon/10035.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hinata",
+      "name_cn": "Hinata",
+      "icon_url": "https://schaledb.com/images/students/icon/10036.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Marina",
+      "name_cn": "Marina",
+      "icon_url": "https://schaledb.com/images/students/icon/10037.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Miyako",
+      "name_cn": "Miyako",
+      "icon_url": "https://schaledb.com/images/students/icon/10038.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Saki",
+      "name_cn": "Saki",
+      "icon_url": "https://schaledb.com/images/students/icon/20014.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Miyu",
+      "name_cn": "Miyu",
+      "icon_url": "https://schaledb.com/images/students/icon/10039.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kaede",
+      "name_cn": "Kaede",
+      "icon_url": "https://schaledb.com/images/students/icon/20015.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Iroha",
+      "name_cn": "Iroha",
+      "icon_url": "https://schaledb.com/images/students/icon/20016.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Michiru",
+      "name_cn": "Michiru",
+      "icon_url": "https://schaledb.com/images/students/icon/16009.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Tsukuyo",
+      "name_cn": "Tsukuyo",
+      "icon_url": "https://schaledb.com/images/students/icon/10040.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Misaki",
+      "name_cn": "Misaki",
+      "icon_url": "https://schaledb.com/images/students/icon/10041.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hiyori",
+      "name_cn": "Hiyori",
+      "icon_url": "https://schaledb.com/images/students/icon/20017.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Atsuko",
+      "name_cn": "Atsuko",
+      "icon_url": "https://schaledb.com/images/students/icon/10042.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Wakamo (Swimsuit)",
+      "name_cn": "Wakamo (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10043.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Nonomi (Swimsuit)",
+      "name_cn": "Nonomi (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10044.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Ayane (Swimsuit)",
+      "name_cn": "Ayane (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/26007.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hoshino (Swimsuit)",
+      "name_cn": "Hoshino (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10045.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Shizuko (Swimsuit)",
+      "name_cn": "Shizuko (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/26008.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Izuna (Swimsuit)",
+      "name_cn": "Izuna (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10046.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Chise (Swimsuit)",
+      "name_cn": "Chise (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10047.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Saori",
+      "name_cn": "Saori",
+      "icon_url": "https://schaledb.com/images/students/icon/10048.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Moe",
+      "name_cn": "Moe",
+      "icon_url": "https://schaledb.com/images/students/icon/20018.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kazusa",
+      "name_cn": "Kazusa",
+      "icon_url": "https://schaledb.com/images/students/icon/10049.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kokona",
+      "name_cn": "Kokona",
+      "icon_url": "https://schaledb.com/images/students/icon/10050.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Utaha (Cheer Squad)",
+      "name_cn": "Utaha (Cheer Squad)",
+      "icon_url": "https://schaledb.com/images/students/icon/10051.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Noa",
+      "name_cn": "Noa",
+      "icon_url": "https://schaledb.com/images/students/icon/10052.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hibiki (Cheer Squad)",
+      "name_cn": "Hibiki (Cheer Squad)",
+      "icon_url": "https://schaledb.com/images/students/icon/16010.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Akane (Bunny)",
+      "name_cn": "Akane (Bunny)",
+      "icon_url": "https://schaledb.com/images/students/icon/20019.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Yuuka (Track)",
+      "name_cn": "Yuuka (Track)",
+      "icon_url": "https://schaledb.com/images/students/icon/10053.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Mari (Track)",
+      "name_cn": "Mari (Track)",
+      "icon_url": "https://schaledb.com/images/students/icon/10054.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hasumi (Track)",
+      "name_cn": "Hasumi (Track)",
+      "icon_url": "https://schaledb.com/images/students/icon/16011.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Himari",
+      "name_cn": "Himari",
+      "icon_url": "https://schaledb.com/images/students/icon/20020.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Shigure",
+      "name_cn": "Shigure",
+      "icon_url": "https://schaledb.com/images/students/icon/10055.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Serina (Christmas)",
+      "name_cn": "Serina (Christmas)",
+      "icon_url": "https://schaledb.com/images/students/icon/10056.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hanae (Christmas)",
+      "name_cn": "Hanae (Christmas)",
+      "icon_url": "https://schaledb.com/images/students/icon/20021.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Haruna (New Year)",
+      "name_cn": "Haruna (New Year)",
+      "icon_url": "https://schaledb.com/images/students/icon/10057.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Fuuka (New Year)",
+      "name_cn": "Fuuka (New Year)",
+      "icon_url": "https://schaledb.com/images/students/icon/20022.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Junko (New Year)",
+      "name_cn": "Junko (New Year)",
+      "icon_url": "https://schaledb.com/images/students/icon/16012.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Mine",
+      "name_cn": "Mine",
+      "icon_url": "https://schaledb.com/images/students/icon/10058.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Mika",
+      "name_cn": "Mika",
+      "icon_url": "https://schaledb.com/images/students/icon/10059.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Megu",
+      "name_cn": "Megu",
+      "icon_url": "https://schaledb.com/images/students/icon/10060.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kanna",
+      "name_cn": "Kanna",
+      "icon_url": "https://schaledb.com/images/students/icon/20023.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Sakurako",
+      "name_cn": "Sakurako",
+      "icon_url": "https://schaledb.com/images/students/icon/10061.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Toki",
+      "name_cn": "Toki",
+      "icon_url": "https://schaledb.com/images/students/icon/10062.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Nagisa",
+      "name_cn": "Nagisa",
+      "icon_url": "https://schaledb.com/images/students/icon/20024.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Koyuki",
+      "name_cn": "Koyuki",
+      "icon_url": "https://schaledb.com/images/students/icon/10063.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kayoko (New Year)",
+      "name_cn": "Kayoko (New Year)",
+      "icon_url": "https://schaledb.com/images/students/icon/10064.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Haruka (New Year)",
+      "name_cn": "Haruka (New Year)",
+      "icon_url": "https://schaledb.com/images/students/icon/20025.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kaho",
+      "name_cn": "Kaho",
+      "icon_url": "https://schaledb.com/images/students/icon/10065.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Aris (Maid)",
+      "name_cn": "Aris (Maid)",
+      "icon_url": "https://schaledb.com/images/students/icon/10066.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Toki (Bunny)",
+      "name_cn": "Toki (Bunny)",
+      "icon_url": "https://schaledb.com/images/students/icon/10067.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Yuzu (Maid)",
+      "name_cn": "Yuzu (Maid)",
+      "icon_url": "https://schaledb.com/images/students/icon/26009.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Reisa",
+      "name_cn": "Reisa",
+      "icon_url": "https://schaledb.com/images/students/icon/10068.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Rumi",
+      "name_cn": "Rumi",
+      "icon_url": "https://schaledb.com/images/students/icon/10069.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Mina",
+      "name_cn": "Mina",
+      "icon_url": "https://schaledb.com/images/students/icon/10070.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Minori",
+      "name_cn": "Minori",
+      "icon_url": "https://schaledb.com/images/students/icon/20026.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Miyako (Swimsuit)",
+      "name_cn": "Miyako (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10071.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Saki (Swimsuit)",
+      "name_cn": "Saki (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10072.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Miyu (Swimsuit)",
+      "name_cn": "Miyu (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/26010.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Shiroko (Swimsuit)",
+      "name_cn": "Shiroko (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/20027.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Ui (Swimsuit)",
+      "name_cn": "Ui (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10073.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hinata (Swimsuit)",
+      "name_cn": "Hinata (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/20028.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Koharu (Swimsuit)",
+      "name_cn": "Koharu (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/16013.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hanako (Swimsuit)",
+      "name_cn": "Hanako (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10074.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Mimori (Swimsuit)",
+      "name_cn": "Mimori (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/20029.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Meru",
+      "name_cn": "Meru",
+      "icon_url": "https://schaledb.com/images/students/icon/10075.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Momiji",
+      "name_cn": "Momiji",
+      "icon_url": "https://schaledb.com/images/students/icon/13013.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kotori (Cheer Squad)",
+      "name_cn": "Kotori (Cheer Squad)",
+      "icon_url": "https://schaledb.com/images/students/icon/10076.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Haruna (Track)",
+      "name_cn": "Haruna (Track)",
+      "icon_url": "https://schaledb.com/images/students/icon/20030.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Ichika",
+      "name_cn": "Ichika",
+      "icon_url": "https://schaledb.com/images/students/icon/10077.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kasumi",
+      "name_cn": "Kasumi",
+      "icon_url": "https://schaledb.com/images/students/icon/10078.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Shigure (Hot Spring)",
+      "name_cn": "Shigure (Hot Spring)",
+      "icon_url": "https://schaledb.com/images/students/icon/20031.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Misaka Mikoto",
+      "name_cn": "Misaka Mikoto",
+      "icon_url": "https://schaledb.com/images/students/icon/10079.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Shokuhou Misaki",
+      "name_cn": "Shokuhou Misaki",
+      "icon_url": "https://schaledb.com/images/students/icon/10080.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Saten Ruiko",
+      "name_cn": "Saten Ruiko",
+      "icon_url": "https://schaledb.com/images/students/icon/26011.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Yukari",
+      "name_cn": "Yukari",
+      "icon_url": "https://schaledb.com/images/students/icon/10081.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Renge",
+      "name_cn": "Renge",
+      "icon_url": "https://schaledb.com/images/students/icon/10082.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kikyou",
+      "name_cn": "Kikyou",
+      "icon_url": "https://schaledb.com/images/students/icon/10083.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Eimi (Swimsuit)",
+      "name_cn": "Eimi (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/20032.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kotama (Camp)",
+      "name_cn": "Kotama (Camp)",
+      "icon_url": "https://schaledb.com/images/students/icon/10084.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hare (Camp)",
+      "name_cn": "Hare (Camp)",
+      "icon_url": "https://schaledb.com/images/students/icon/10085.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Ako (Dress)",
+      "name_cn": "Ako (Dress)",
+      "icon_url": "https://schaledb.com/images/students/icon/10087.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Ibuki",
+      "name_cn": "Ibuki",
+      "icon_url": "https://schaledb.com/images/students/icon/16014.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Makoto",
+      "name_cn": "Makoto",
+      "icon_url": "https://schaledb.com/images/students/icon/20033.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hina (Dress)",
+      "name_cn": "Hina (Dress)",
+      "icon_url": "https://schaledb.com/images/students/icon/10086.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kayoko (Dress)",
+      "name_cn": "Kayoko (Dress)",
+      "icon_url": "https://schaledb.com/images/students/icon/10088.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Aru (Dress)",
+      "name_cn": "Aru (Dress)",
+      "icon_url": "https://schaledb.com/images/students/icon/10089.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Akari (New Year)",
+      "name_cn": "Akari (New Year)",
+      "icon_url": "https://schaledb.com/images/students/icon/20034.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Umika",
+      "name_cn": "Umika",
+      "icon_url": "https://schaledb.com/images/students/icon/10090.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Tsubaki (Guide)",
+      "name_cn": "Tsubaki (Guide)",
+      "icon_url": "https://schaledb.com/images/students/icon/20035.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kazusa (Band)",
+      "name_cn": "Kazusa (Band)",
+      "icon_url": "https://schaledb.com/images/students/icon/10091.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Yoshimi (Band)",
+      "name_cn": "Yoshimi (Band)",
+      "icon_url": "https://schaledb.com/images/students/icon/10092.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Airi (Band)",
+      "name_cn": "Airi (Band)",
+      "icon_url": "https://schaledb.com/images/students/icon/16015.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kirara",
+      "name_cn": "Kirara",
+      "icon_url": "https://schaledb.com/images/students/icon/10093.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Momoi (Maid)",
+      "name_cn": "Momoi (Maid)",
+      "icon_url": "https://schaledb.com/images/students/icon/10094.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Midori (Maid)",
+      "name_cn": "Midori (Maid)",
+      "icon_url": "https://schaledb.com/images/students/icon/10095.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Serika (Swimsuit)",
+      "name_cn": "Serika (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/20036.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kanna (Swimsuit)",
+      "name_cn": "Kanna (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10096.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Fubuki (Swimsuit)",
+      "name_cn": "Fubuki (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/20037.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kirino (Swimsuit)",
+      "name_cn": "Kirino (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/26012.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Moe (Swimsuit)",
+      "name_cn": "Moe (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10097.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hoshino (Armed)",
+      "name_cn": "Hoshino (Armed)",
+      "icon_url": "https://schaledb.com/images/students/icon/10098.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hoshino (Armed)",
+      "name_cn": "Hoshino (Armed)",
+      "icon_url": "https://schaledb.com/images/students/icon/10099.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Shiroko*Terror",
+      "name_cn": "Shiroko*Terror",
+      "icon_url": "https://schaledb.com/images/students/icon/10100.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Atsuko (Swimsuit)",
+      "name_cn": "Atsuko (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/26013.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Saori (Swimsuit)",
+      "name_cn": "Saori (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10101.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hiyori (Swimsuit)",
+      "name_cn": "Hiyori (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10102.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Marina (Qipao)",
+      "name_cn": "Marina (Qipao)",
+      "icon_url": "https://schaledb.com/images/students/icon/10103.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Tomoe (Qipao)",
+      "name_cn": "Tomoe (Qipao)",
+      "icon_url": "https://schaledb.com/images/students/icon/20038.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Reijo",
+      "name_cn": "Reijo",
+      "icon_url": "https://schaledb.com/images/students/icon/10104.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kisaki",
+      "name_cn": "Kisaki",
+      "icon_url": "https://schaledb.com/images/students/icon/20039.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Mari (Pop Idol)",
+      "name_cn": "Mari (Pop Idol)",
+      "icon_url": "https://schaledb.com/images/students/icon/10105.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Sakurako (Pop Idol)",
+      "name_cn": "Sakurako (Pop Idol)",
+      "icon_url": "https://schaledb.com/images/students/icon/10106.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Mine (Pop Idol)",
+      "name_cn": "Mine (Pop Idol)",
+      "icon_url": "https://schaledb.com/images/students/icon/16016.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Chiaki",
+      "name_cn": "Chiaki",
+      "icon_url": "https://schaledb.com/images/students/icon/10107.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Satsuki",
+      "name_cn": "Satsuki",
+      "icon_url": "https://schaledb.com/images/students/icon/20040.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Yuuka (Pajamas)",
+      "name_cn": "Yuuka (Pajamas)",
+      "icon_url": "https://schaledb.com/images/students/icon/10108.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Noa (Pajamas)",
+      "name_cn": "Noa (Pajamas)",
+      "icon_url": "https://schaledb.com/images/students/icon/10109.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Seia",
+      "name_cn": "Seia",
+      "icon_url": "https://schaledb.com/images/students/icon/10110.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Asuna (School)",
+      "name_cn": "Asuna (School)",
+      "icon_url": "https://schaledb.com/images/students/icon/10112.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Karin (School)",
+      "name_cn": "Karin (School)",
+      "icon_url": "https://schaledb.com/images/students/icon/26014.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Neru (School)",
+      "name_cn": "Neru (School)",
+      "icon_url": "https://schaledb.com/images/students/icon/10111.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Rio",
+      "name_cn": "Rio",
+      "icon_url": "https://schaledb.com/images/students/icon/20041.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Maki (Camp)",
+      "name_cn": "Maki (Camp)",
+      "icon_url": "https://schaledb.com/images/students/icon/20042.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Sena (Casual)",
+      "name_cn": "Sena (Casual)",
+      "icon_url": "https://schaledb.com/images/students/icon/10113.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Juri (Part-Timer)",
+      "name_cn": "Juri (Part-Timer)",
+      "icon_url": "https://schaledb.com/images/students/icon/10114.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Izumi (New Year)",
+      "name_cn": "Izumi (New Year)",
+      "icon_url": "https://schaledb.com/images/students/icon/20043.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Rei",
+      "name_cn": "Rei",
+      "icon_url": "https://schaledb.com/images/students/icon/10115.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Sumire (Part-Timer)",
+      "name_cn": "Sumire (Part-Timer)",
+      "icon_url": "https://schaledb.com/images/students/icon/20044.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Saori (Dress)",
+      "name_cn": "Saori (Dress)",
+      "icon_url": "https://schaledb.com/images/students/icon/10116.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hikari",
+      "name_cn": "Hikari",
+      "icon_url": "https://schaledb.com/images/students/icon/10117.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Nozomi",
+      "name_cn": "Nozomi",
+      "icon_url": "https://schaledb.com/images/students/icon/10118.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Aoba",
+      "name_cn": "Aoba",
+      "icon_url": "https://schaledb.com/images/students/icon/16017.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Pina (Guide)",
+      "name_cn": "Pina (Guide)",
+      "icon_url": "https://schaledb.com/images/students/icon/20045.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Nagusa",
+      "name_cn": "Nagusa",
+      "icon_url": "https://schaledb.com/images/students/icon/10119.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Niya",
+      "name_cn": "Niya",
+      "icon_url": "https://schaledb.com/images/students/icon/20046.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Natsu (Band)",
+      "name_cn": "Natsu (Band)",
+      "icon_url": "https://schaledb.com/images/students/icon/10120.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Yukari (Swimsuit)",
+      "name_cn": "Yukari (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10121.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Renge (Swimsuit)",
+      "name_cn": "Renge (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/13014.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kikyou (Swimsuit)",
+      "name_cn": "Kikyou (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/20047.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Seia (Swimsuit)",
+      "name_cn": "Seia (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10123.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Hasumi (Swimsuit)",
+      "name_cn": "Hasumi (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10124.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Ichika (Swimsuit)",
+      "name_cn": "Ichika (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/26015.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Nagisa (Swimsuit)",
+      "name_cn": "Nagisa (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/20048.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Mika (Swimsuit)",
+      "name_cn": "Mika (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10122.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Eri",
+      "name_cn": "Eri",
+      "icon_url": "https://schaledb.com/images/students/icon/10125.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kanoe",
+      "name_cn": "Kanoe",
+      "icon_url": "https://schaledb.com/images/students/icon/10126.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Misaki (Swimsuit)",
+      "name_cn": "Misaki (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/20049.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Miyo",
+      "name_cn": "Miyo",
+      "icon_url": "https://schaledb.com/images/students/icon/10127.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Fuyu",
+      "name_cn": "Fuyu",
+      "icon_url": "https://schaledb.com/images/students/icon/10128.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Ritsu",
+      "name_cn": "Ritsu",
+      "icon_url": "https://schaledb.com/images/students/icon/20050.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Reisa (Magical)",
+      "name_cn": "Reisa (Magical)",
+      "icon_url": "https://schaledb.com/images/students/icon/20051.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Suzumi (Magical)",
+      "name_cn": "Suzumi (Magical)",
+      "icon_url": "https://schaledb.com/images/students/icon/10129.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Rabu",
+      "name_cn": "Rabu",
+      "icon_url": "https://schaledb.com/images/students/icon/16018.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Subaru",
+      "name_cn": "Subaru",
+      "icon_url": "https://schaledb.com/images/students/icon/10130.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Takane",
+      "name_cn": "Takane",
+      "icon_url": "https://schaledb.com/images/students/icon/10131.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Yakumo",
+      "name_cn": "Yakumo",
+      "icon_url": "https://schaledb.com/images/students/icon/20052.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Tsukuyo (Dress)",
+      "name_cn": "Tsukuyo (Dress)",
+      "icon_url": "https://schaledb.com/images/students/icon/10132.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Michiru (Dress)",
+      "name_cn": "Michiru (Dress)",
+      "icon_url": "https://schaledb.com/images/students/icon/20053.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Rio (Armed)",
+      "name_cn": "Rio (Armed)",
+      "icon_url": "https://schaledb.com/images/students/icon/10133.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Toki (Armed)",
+      "name_cn": "Toki (Armed)",
+      "icon_url": "https://schaledb.com/images/students/icon/16019.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Himari (Armed)",
+      "name_cn": "Himari (Armed)",
+      "icon_url": "https://schaledb.com/images/students/icon/20054.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Aris (Armed)",
+      "name_cn": "Aris (Armed)",
+      "icon_url": "https://schaledb.com/images/students/icon/10134.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Kei",
+      "name_cn": "Kei",
+      "icon_url": "https://schaledb.com/images/students/icon/10135.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Eimi (Armed)",
+      "name_cn": "Eimi (Armed)",
+      "icon_url": "https://schaledb.com/images/students/icon/10136.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Yuzu (Armed)",
+      "name_cn": "Yuzu (Armed)",
+      "icon_url": "https://schaledb.com/images/students/icon/20055.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Koyuki (Pajamas)",
+      "name_cn": "Koyuki (Pajamas)",
+      "icon_url": "https://schaledb.com/images/students/icon/20056.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Konoka",
+      "name_cn": "Konoka",
+      "icon_url": "https://schaledb.com/images/students/icon/10137.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Rena",
+      "name_cn": "Rena",
+      "icon_url": "https://schaledb.com/images/students/icon/10138.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    }
+  ]
+}

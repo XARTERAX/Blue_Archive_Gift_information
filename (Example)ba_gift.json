@@ -1,0 +1,72 @@
+{
+  "students": [
+    {
+      "name": "Hina (Swimsuit)",
+      "name_cn": "Hina (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10022.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Iori (Swimsuit)",
+      "name_cn": "Iori (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/10023.png",
+      "gifts": [
+        {
+          "name": "暂无礼物数据",
+          "affection": 0
+        }
+      ]
+    },
+    {
+      "name": "Izumi (Swimsuit)",
+      "name_cn": "Izumi (Swimsuit)",
+      "icon_url": "https://schaledb.com/images/students/icon/16006.png",
+      "gifts": [
+        {
+          "name": "法式正统派巴菲",
+          "affection": 180
+        },
+        {
+          "name": "抹茶滚珠饮料",
+          "affection": 60
+        },
+        {
+          "name": "游泳圈",
+          "affection": 60
+        },
+        {
+          "name":"豪华饼干盒",
+          "affection": 40
+        },
+        {
+          "name":"应急口粮",
+          "affection": 40
+        }
+      ]
+    },
+    {
+      "name": "Shiroko (Cycling)",
+      "name_cn": "Shiroko (Cycling)",
+      "icon_url": "https://schaledb.com/images/students/icon/10024.png",
+      "gifts": [
+        {
+          "name": "藏宝图",
+          "affection": 60
+        },
+        {
+          "name": "佩洛洛腹肌滚轮",
+          "affection": 40
+        },
+        {
+          "name": "健身环",
+          "affection": 40
+        }
+      ]
+    }
+  ]
+}
